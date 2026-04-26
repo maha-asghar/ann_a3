@@ -1,0 +1,33 @@
+MODEL 4 — Gradient Boosting / HistGradientBoosting (GloVe 300d)
+=======================================================
+Note: Uses HistGradientBoostingClassifier for speed
+
+Training Time : 42.3s
+
+Metric                  TRAIN     TEST      GAP
+-----------------------------------------------
+Accuracy               0.9329   0.9081  +0.0248   OK
+F1 Weighted            0.9391   0.9161  +0.0230   OK
+F1 Macro               0.8512   0.7933  +0.0579   OVERFIT
+F1 Non-Toxic           0.9615   0.9473  +0.0141   OK
+F1 Toxic               0.7409   0.6394  +0.1016   OVERFIT
+
+[TRAIN] Classification Report:
+              precision    recall  f1-score   support
+
+   Non-Toxic       0.99      0.93      0.96    111537
+       Toxic       0.61      0.94      0.74     12603
+
+    accuracy                           0.93    124140
+   macro avg       0.80      0.94      0.85    124140
+weighted avg       0.95      0.93      0.94    124140
+
+[TEST]  Classification Report:
+              precision    recall  f1-score   support
+
+   Non-Toxic       0.98      0.92      0.95     27885
+       Toxic       0.53      0.80      0.64      3151
+
+    accuracy                           0.91     31036
+   macro avg       0.75      0.86      0.79     31036
+weighted avg       0.93      0.91      0.92     31036

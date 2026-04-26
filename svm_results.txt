@@ -1,0 +1,16 @@
+SVM (TF-IDF + GloVe 300d) — Jigsaw Toxic Comments
+==================================================
+Accuracy      : 0.9496
+F1 (weighted) : 0.9504
+F1 (macro)    : 0.8665
+F1 Non-Toxic  : 0.9718
+F1 Toxic      : 0.7613
+
+              precision    recall  f1-score   support
+
+   Non-Toxic       0.98      0.97      0.97     27885
+       Toxic       0.73      0.79      0.76      3151
+
+    accuracy                           0.95     31036
+   macro avg       0.85      0.88      0.87     31036
+weighted avg       0.95      0.95      0.95     31036
